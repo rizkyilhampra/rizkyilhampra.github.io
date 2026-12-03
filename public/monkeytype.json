@@ -5,9 +5,9 @@
       "name": "rizkyilhamp",
       "addedAt": 1674524399596,
       "typingStats": {
-        "completedTests": 1387,
-        "startedTests": 2738,
-        "timeTyping": 46249.00999999989
+        "completedTests": 1390,
+        "startedTests": 2745,
+        "timeTyping": 46361.46999999989
       },
       "personalBests": {
         "time": {
@@ -159,7 +159,7 @@
           ]
         }
       },
-      "xp": 363280,
+      "xp": 364467,
       "streak": 1,
       "maxStreak": 15,
       "isPremium": false,
@@ -173,8 +173,8 @@
     }
   },
   "summary": {
-    "tests": 1387,
-    "timeTyping": 46249.00999999989
+    "tests": 1390,
+    "timeTyping": 46361.46999999989
   },
   "pbs": {
     "time15": {
@@ -189,6 +189,30 @@
     }
   },
   "recent": [
+    {
+      "wpm": 90,
+      "acc": 0.9516,
+      "mode": "time",
+      "time": 60,
+      "language": "indonesian",
+      "timestamp": 1796283084000
+    },
+    {
+      "wpm": 96,
+      "acc": 0.9763,
+      "mode": "time",
+      "time": 60,
+      "language": "indonesian",
+      "timestamp": 1796282931000
+    },
+    {
+      "wpm": 88,
+      "acc": 0.9740000000000001,
+      "mode": "time",
+      "time": 60,
+      "language": "indonesian",
+      "timestamp": 1796282895000
+    },
     {
       "wpm": 99,
       "acc": 0.9729000000000001,
@@ -324,31 +348,7 @@
       "time": 60,
       "language": "indonesian",
       "timestamp": 1793411271000
-    },
-    {
-      "wpm": 94,
-      "acc": 0.9873999999999999,
-      "mode": "time",
-      "time": 60,
-      "language": "indonesian",
-      "timestamp": 1792043826000
-    },
-    {
-      "wpm": 101,
-      "acc": 0.996,
-      "mode": "time",
-      "time": 60,
-      "language": "indonesian",
-      "timestamp": 1792043780000
-    },
-    {
-      "wpm": 96,
-      "acc": 0.9732999999999999,
-      "mode": "time",
-      "time": 60,
-      "language": "indonesian",
-      "timestamp": 1791257377000
     }
   ],
-  "fetchedAt": "2026-12-02T10:01:24.576Z"
+  "fetchedAt": "2026-12-03T14:24:18.732Z"
 }
