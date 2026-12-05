@@ -5,9 +5,9 @@
       "name": "rizkyilhamp",
       "addedAt": 1674524399596,
       "typingStats": {
-        "completedTests": 1390,
-        "startedTests": 2745,
-        "timeTyping": 46361.46999999989
+        "completedTests": 1391,
+        "startedTests": 2746,
+        "timeTyping": 46391.46999999989
       },
       "personalBests": {
         "time": {
@@ -159,7 +159,7 @@
           ]
         }
       },
-      "xp": 364467,
+      "xp": 365525,
       "streak": 1,
       "maxStreak": 15,
       "isPremium": false,
@@ -173,8 +173,8 @@
     }
   },
   "summary": {
-    "tests": 1390,
-    "timeTyping": 46361.46999999989
+    "tests": 1391,
+    "timeTyping": 46391.46999999989
   },
   "pbs": {
     "time15": {
@@ -189,6 +189,14 @@
     }
   },
   "recent": [
+    {
+      "wpm": 102,
+      "acc": 0.9848,
+      "mode": "time",
+      "time": 60,
+      "language": "indonesian",
+      "timestamp": 1796444968000
+    },
     {
       "wpm": 90,
       "acc": 0.9516,
@@ -340,15 +348,7 @@
       "time": 60,
       "language": "indonesian",
       "timestamp": 1793590094000
-    },
-    {
-      "wpm": 96,
-      "acc": 0.9959,
-      "mode": "time",
-      "time": 60,
-      "language": "indonesian",
-      "timestamp": 1793411271000
     }
   ],
-  "fetchedAt": "2026-12-04T12:51:36.556Z"
+  "fetchedAt": "2026-12-05T05:54:33.238Z"
 }
