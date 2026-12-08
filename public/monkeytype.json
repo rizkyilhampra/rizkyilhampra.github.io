@@ -5,9 +5,9 @@
       "name": "rizkyilhamp",
       "addedAt": 1674524399596,
       "typingStats": {
-        "completedTests": 1391,
-        "startedTests": 2746,
-        "timeTyping": 46391.46999999989
+        "completedTests": 1396,
+        "startedTests": 2759,
+        "timeTyping": 46593.1499999999
       },
       "personalBests": {
         "time": {
@@ -159,7 +159,7 @@
           ]
         }
       },
-      "xp": 365525,
+      "xp": 366870,
       "streak": 1,
       "maxStreak": 15,
       "isPremium": false,
@@ -173,8 +173,8 @@
     }
   },
   "summary": {
-    "tests": 1391,
-    "timeTyping": 46391.46999999989
+    "tests": 1396,
+    "timeTyping": 46593.1499999999
   },
   "pbs": {
     "time15": {
@@ -189,6 +189,46 @@
     }
   },
   "recent": [
+    {
+      "wpm": 86,
+      "acc": 0.9367,
+      "mode": "time",
+      "time": 60,
+      "language": "indonesian",
+      "timestamp": 1796630192000
+    },
+    {
+      "wpm": 95,
+      "acc": 0.9834999999999999,
+      "mode": "time",
+      "time": 60,
+      "language": "indonesian",
+      "timestamp": 1796629910000
+    },
+    {
+      "wpm": 104,
+      "acc": 0.9813,
+      "mode": "time",
+      "time": 60,
+      "language": "indonesian",
+      "timestamp": 1796629860000
+    },
+    {
+      "wpm": 95,
+      "acc": 0.9843999999999999,
+      "mode": "time",
+      "time": 60,
+      "language": "indonesian",
+      "timestamp": 1796629756000
+    },
+    {
+      "wpm": 110,
+      "acc": 0.9895999999999999,
+      "mode": "time",
+      "time": 60,
+      "language": "indonesian",
+      "timestamp": 1796629136000
+    },
     {
       "wpm": 102,
       "acc": 0.9848,
@@ -308,47 +348,7 @@
       "time": 60,
       "language": "indonesian",
       "timestamp": 1793590490000
-    },
-    {
-      "wpm": 97,
-      "acc": 0.9653,
-      "mode": "time",
-      "time": 60,
-      "language": "indonesian",
-      "timestamp": 1793590369000
-    },
-    {
-      "wpm": 91,
-      "acc": 0.9213,
-      "mode": "time",
-      "time": 60,
-      "language": "indonesian",
-      "timestamp": 1793590337000
-    },
-    {
-      "wpm": 98,
-      "acc": 0.9804999999999999,
-      "mode": "time",
-      "time": 60,
-      "language": "indonesian",
-      "timestamp": 1793590219000
-    },
-    {
-      "wpm": 91,
-      "acc": 0.9470000000000001,
-      "mode": "time",
-      "time": 60,
-      "language": "indonesian",
-      "timestamp": 1793590128000
-    },
-    {
-      "wpm": 100,
-      "acc": 0.9699,
-      "mode": "time",
-      "time": 60,
-      "language": "indonesian",
-      "timestamp": 1793590094000
     }
   ],
-  "fetchedAt": "2026-12-07T06:02:48.371Z"
+  "fetchedAt": "2026-12-08T01:11:40.962Z"
 }
